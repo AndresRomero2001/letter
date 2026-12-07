@@ -2449,6 +2449,15 @@
       "role": "user",
       "ip": "47.79.226.125",
       "fp": "824719be"
+    },
+    {
+      "ts": "7/12/2026, 4:52:51",
+      "tsISO": "2026-12-07T03:52:51.119Z",
+      "type": "disclaimer_shown",
+      "detail": "",
+      "role": "user",
+      "ip": "47.79.226.125",
+      "fp": "824719be"
     }
   ],
   "textAlign": "justify",

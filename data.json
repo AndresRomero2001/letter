@@ -2458,6 +2458,15 @@
       "role": "user",
       "ip": "47.79.226.125",
       "fp": "824719be"
+    },
+    {
+      "ts": "7/12/2026, 4:57:28",
+      "tsISO": "2026-12-07T03:57:28.121Z",
+      "type": "read",
+      "detail": "Aceptó leer la carta",
+      "role": "user",
+      "ip": "47.79.226.125",
+      "fp": "824719be"
     }
   ],
   "textAlign": "justify",
